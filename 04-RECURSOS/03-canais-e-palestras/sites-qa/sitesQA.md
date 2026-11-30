@@ -105,6 +105,7 @@
 - [tryqa](https://tryqa.com/)
 - [isolution](https://isolution.pro/pt/t)
 - [academy gatling](https://academy.gatling.io/)
+- [QA-ace](https://qa-ace.com/en) - Glossário gratuito de várias certificações ISTQB, guias de preparação e simulador interativo de provas (em inglês).
 
 ## Livros
 
